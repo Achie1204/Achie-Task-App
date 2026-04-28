@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "808598134806",
+    "project_id": "strm-855fb",
+    "storage_bucket": "strm-855fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808598134806:android:573805ac1ac56e71bfd537",
+        "android_client_info": {
+          "package_name": "com.example.achie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZYyBJHD510S4KCBOyL21AKX26iRs1vo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
