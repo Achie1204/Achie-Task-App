@@ -1,17 +1,23 @@
-# AchieApp
+#Achie Task App
 
-A new Flutter project.
+##Features
 
-## Getting Started
+*Firebase Authentication (Login)
+*Offline Task Storage (SQLite)
+*Cloud Sync (Firestore)
 
-This project is a starting point for a Flutter application.
+##How It Works
 
-A few resources to get you started if this is your first Flutter project:
+*Tasks are saved locally when offline
+*Automatically synced to cloud when internet is restored
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+##Run the App
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+flutter pub get
+flutter run
+
+##Demo Coverage
+
+*Login
+*Offline task entry
+*Sync to Firestore
